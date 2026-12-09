@@ -403,5 +403,9 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung \
     vendor/qcom/opensource/usb/etc
 
+# Dexpreopt speed-compile Settings
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Settings
+
 # Inherit proprietary blobs
 $(call inherit-product, vendor/samsung/sm8250-common/sm8250-common-vendor.mk)
